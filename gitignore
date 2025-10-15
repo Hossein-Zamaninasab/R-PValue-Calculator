@@ -1,0 +1,19 @@
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+
+# User-specific files
+.Rproj.user/
+
+# Example folder
+.Renviron
+
+# Knitr cache, RMarkdown files
+*_cache/
+/cache/
+
+# R packages folder
+/renv/
